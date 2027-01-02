@@ -64,5 +64,123 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Lucy Goods, Inc is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://lucy.co/
+Lucy Goods, Inc. is the company behind Lucy, a Y Combinator-backed consumer brand that makes nicotine gum and tobacco-free nicotine pouches in a range of strengths and flavors such as Mint, Mango and Espresso, sold to adults 21 and over. It runs a Shopify-based direct-to-consumer store at lucy.co with subscription ordering, regional storefronts for Canada and the UK, and a separate wholesale channel for retailers. No public developer API or documentation is published.
+
+**Areas:** Company · Consumer Goods · Nicotine · E-Commerce · Direct To Consumer · Wholesale · Subscriptions
+
+## Lucy Goods, Inc on APIs.io
+
+Everything profiled for Lucy Goods, Inc is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/lucy-goods-inc/](https://apis.io/providers/lucy-goods-inc/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Lucy UCP Storefront (MCP)](https://apis.io/apis/lucy-goods-inc/lucy-ucp-storefront/) — Agent shopping interface for the LUCY US store at lucy.co. The store's llms.txt says it implements the Universal Commerce Protocol (UCP) for product…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Lucy Goods, Inc Authentication](https://apis.io/security/lucy-goods-inc/lucy-goods-inc-authentication/)
+- [Lucy Goods, Inc Domain Security](https://apis.io/security/lucy-goods-inc/lucy-goods-inc-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Lucy Goods, Inc Plans Pricing](https://apis.io/plans/lucy-goods-inc/lucy-goods-inc-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Lucy Goods, Inc Rate Limits](https://apis.io/rate-limits/lucy-goods-inc/lucy-goods-inc-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://lucy.co/)
+- [Documentation](https://help.lucy.co/)
+- [Support](https://lucy.gorgias.help/en-US)
+- [Blog](https://lucy.co/blogs/news)
+- [Terms of service](https://lucy.co/pages/legal)
+- [Privacy policy](https://lucy.co/pages/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 21.1** — emerging · rubric 0.47.0 · scored 2027-01-02
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 0.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 27.9 |
+| Access clarity | 27.7 |
+
+**Agent readiness 14.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | platform (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | platform (partial credit) |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+| Health API | na |
+| Credential Identity API | na |
+| OpenAPI Self Served | na |
+| Key Lifecycle API | na |
+| Webhook Operations | na |
+
+**Regulatory alignment 20.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/lucy-goods-inc/](https://apis.io/providers/lucy-goods-inc/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Lucy Goods, Inc: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/lucy-goods-inc/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
